@@ -1,0 +1,4 @@
+split,tahun,gambar,observasi,spesies_category_id,gambar_beracun,observasi_beracun
+Latih,1963-2021,46842,25786,215,5843,3491
+Validasi,2022-2022,9412,4687,193,1742,944
+Uji,2023-2023,10738,5531,196,1823,1012
